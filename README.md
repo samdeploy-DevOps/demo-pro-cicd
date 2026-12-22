@@ -1,5 +1,7 @@
 # Demo 3 — Pro deployment with CI/CD (SamDeploy demo)
 
+▶ Live demo: https://samdeploy-demo-pro.onrender.com (free hosting — may take ~30s to wake)
+
 > **Demo project, not client work.** Built by SamDeploy to show proof for the
 > **Pro package — ₹9,999**: AWS/VPS setup, Docker + CI/CD pipeline, database,
 > backups, handover document, 7 days' post-launch support.
